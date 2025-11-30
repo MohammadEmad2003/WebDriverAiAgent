@@ -1,31 +1,31 @@
-# Python venv folders
+# Python virtual environments
 venv/
-.env/
-.env
+.venv/
+*/venv/
 
-# Byte-compiled / cache
-__pycache__/
-*.pyc
-
-# Environment / secrets
+# env files
 .env
 *.env
-*.key
-*.secret
 
-# VSCode
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
 .vscode/
+.idea/
 
 # Logs
 *.log
 
-# macOS / Linux
-.DS_Store
-
-# Python build
-build/
-dist/
-*.egg-info/
-
-# Playwright browser storage/cache
+# Playwright cache
 playwright/.cache/
+playwright/.auth/
+
+# Node
+node_modules/
+
+# System files
+.DS_Store
+Thumbs.db

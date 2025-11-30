@@ -1,0 +1,17 @@
+# HTTP server + ASGI
+fastapi==0.104.1
+uvicorn==0.24.0
+
+# Playwright (browser automation)
+playwright==1.40.0
+
+# Google Gen AI (Gemini) SDK
+google-genai==0.6.0
+
+# LangChain
+langchain==0.1.0
+
+# misc
+requests==2.31.0
+python-dotenv==1.0.0
+pydantic==2.5.0
